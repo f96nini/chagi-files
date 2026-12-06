@@ -1,8 +1,8 @@
 {
   "android": {
-    "versionCode": 14,
-    "versionName": "2.7",
-    "apkPath": "downloads/Chagi-v2.7.apk",
-    "sha256": "8677803fd0eb4814e489db7d475fdba042024383e440709de6f947b7ed9b801d"
+    "versionCode": 15,
+    "versionName": "2.8",
+    "apkPath": "downloads/Chagi-v2.8.apk",
+    "sha256": "18107e6c9c2d264e11fbf87b897bcf3b8a49e6ca13267ddce23079822b91858c"
   }
 }
