@@ -1,0 +1,8 @@
+{
+  "android": {
+    "versionCode": 12,
+    "versionName": "2.5",
+    "apkPath": "downloads/Chagi-v2.5.apk",
+    "sha256": "d721f35eb577e4df036664bbf7b37429703c42caead8c307202ed01d1b1017c5"
+  }
+}
